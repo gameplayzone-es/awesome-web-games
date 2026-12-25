@@ -43,6 +43,11 @@ Here are some of the awesome web games featured in this repo:
 - **Description:** Enter the thrilling world of Draw Defense, an innovative castle defense game that puts your strategic skills to the ultimate test. Armed with just your mouse and quick thinking, you'll create defensive lines that crash down upon waves of approaching enemies. This unique mechanic transforms simple drawing into a powerful weapon against the invading forces.
 - **Link:** [Play Now](https://www.joygames.io/game/draw-defense)
 
+### 6. [Rome: War of Empires](https://rome-war-of-empires.surge.sh)
+- **Genre:** Strategy
+- **Description:** Rome: War of Empires is a free 3D Roman real-time strategy game by Game Play Zone, playable directly in the browser. Command armies with tactical formations and fight through a campaign across 15 provinces.
+- **Link:** [Play Now](https://rome-war-of-empires.surge.sh)
+
 ## Contributing
 
 Contributions to this repository are welcome! Here’s how you can help:
